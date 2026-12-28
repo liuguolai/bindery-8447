@@ -1,0 +1,10 @@
+{
+  "title": "回看与跳看",
+  "events": [
+    {"type": "play", "from": 0, "to": 24000},
+    {"type": "seek", "to": 18000},
+    {"type": "play", "from": 18000, "to": 35000},
+    {"type": "seek", "to": 48000},
+    {"type": "play", "from": 48000, "to": 60000}
+  ]
+}

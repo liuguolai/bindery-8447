@@ -1,0 +1,13 @@
+{
+  "title": "补看后答对一题",
+  "events": [
+    {"type": "play", "from": 0, "to": 24000},
+    {"type": "seek", "to": 18000},
+    {"type": "play", "from": 18000, "to": 35000},
+    {"type": "seek", "to": 48000},
+    {"type": "play", "from": 48000, "to": 60000},
+    {"type": "seek", "to": 35000},
+    {"type": "play", "from": 35000, "to": 36000},
+    {"type": "quiz", "score": 1}
+  ]
+}
